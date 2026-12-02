@@ -1,0 +1,8 @@
+services:
+  portfolio:
+    build: .
+    image: adeyemi_olukayode_final_site
+    container_name: adeyemi_olukayode_coding_assignment14
+    ports:
+      - '5575:5575'
+    restart: unless-stopped
