@@ -7,12 +7,11 @@ export const contactEmail = 'oadeyemi85@academic.rrc.ca';
 /* ---------- Basic information ---------- */
 export const profile = {
   name: 'Olukayode Adeyemi',
-  tagline: 'Web development student building tested, documented and deployable React applications',
+  tagline: 'Web development student building practical applications with React, Rails and PHP',
   bio:
-    'I am a web development student who enjoys turning small, reusable pieces into complete ' +
-    'applications. This portfolio collects my coursework so far: a React and TypeScript component ' +
-    'library documented in Storybook, an automated code-quality pipeline with Husky and GitHub ' +
-    'Actions, and Docker containers that ship each project as a production build.',
+    'My coursework spans Rails trail, store and CRM applications, a PHP and MySQL movie catalogue, ' +
+    'and a charity website, alongside React component libraries and CI/CD projects. I enjoy turning ' +
+    'ideas into practical, tested applications and making their code easy to explore.',
   facts: [
     { label: 'Name', value: 'Olukayode Adeyemi' },
     { label: 'Program', value: 'Web Development (course WEBD-3012)' },
@@ -34,35 +33,35 @@ export interface WorkItem {
 
 export const work: WorkItem[] = [
   {
-    title: 'UI Garden Component Library',
+    title: 'Assignment 11: Dockerized React App',
     description:
-      'A library of 13 reusable React components (Button, Table, Dropdown, Card and more) styled ' +
-      'with styled-components, documented in Storybook with default and disabled states, and ' +
-      'packaged in a Docker container.',
+      'A Create React App starter running in a Node Docker container, serving the required "Codin 1" ' +
+      'heading on port 7775 as a consistent development environment.',
+    image: makeBanner('React + Docker', '#0ea5e9', '#2563eb'),
+    link: `${githubUrl}/adeyemi_olukayode_coding_assignment11`,
+    techList: ['React', 'Create React App', 'Docker', 'Node.js'],
+  },
+  {
+    title: 'Assignment 12: UI Garden Component Library',
+    description:
+      'A Create React App and TypeScript library of 13 reusable styled-components, documented with ' +
+      'Default and Disabled Storybook stories, tested with Jest and React Testing Library, and ' +
+      'served as a Docker production build on port 8083.',
     image: makeBanner('UI Garden', '#0ea5e9', '#6366f1'),
     link: `${githubUrl}/adeyemi_olukayode_coding_assignment12`,
-    techList: ['React', 'TypeScript', 'styled-components', 'Storybook', 'Docker'],
+    techList: ['React', 'TypeScript', 'styled-components', 'Storybook', 'Jest', 'Docker'],
   },
   {
-    title: 'Component Test Suite',
+    title: 'Assignment 13: Build Checks and CI/CD',
     description:
-      'Unit tests for every component that check it is visible and that the background colour ' +
-      'and cursor change in the disabled state, using Jest, React Testing Library and jest-dom.',
-    image: makeBanner('Tests', '#16a34a', '#0d9488'),
-    link: `${githubUrl}/adeyemi_olukayode_coding_assignment12`,
-    techList: ['Jest', 'React Testing Library', 'TypeScript'],
-  },
-  {
-    title: 'Build Checks Pipeline',
-    description:
-      'A quality gate that runs Prettier, ESLint and the tests in a Husky pre-commit hook and ' +
-      'repeats them in GitHub Actions, so broken code cannot be committed or merged unnoticed.',
+      'Extended UI Garden with a Husky pre-commit quality gate and GitHub Actions checks for ' +
+      'Prettier, ESLint and tests, then built and served the production app with Docker on port 8018.',
     image: makeBanner('CI/CD', '#f97316', '#dc2626'),
     link: `${githubUrl}/adeyemi_olukayode_coding_assignment13`,
     techList: ['Husky', 'ESLint', 'Prettier', 'GitHub Actions', 'Docker'],
   },
   {
-    title: 'This Portfolio Site',
+    title: 'Assignment 14: This Portfolio Site',
     description:
       'A multi-page portfolio built from the component library: React Router for navigation, ' +
       'every page assembled from library components, and a multi-stage Docker build served by nginx.',
@@ -70,12 +69,66 @@ export const work: WorkItem[] = [
     link: `${githubUrl}/adeyemi_olukayode_coding_assignment14`,
     techList: ['React', 'React Router', 'TypeScript', 'Storybook', 'Docker', 'nginx'],
   },
+  {
+    title: 'Intro to Rails: Trail Finder',
+    description:
+      'A Rails trail directory for searching trails and parks, filtering by Ontario region or trail ' +
+      'feature, browsing paginated results, viewing trail details and exploring map markers.',
+    image: makeBanner('Trail Finder', '#15803d', '#0f766e'),
+    link: `${githubUrl}/Intro-to-Rails-Project`,
+    techList: ['Ruby', 'Ruby on Rails', 'Active Record'],
+  },
+  {
+    title: 'Prairie Peak Outfitters Online Store',
+    description:
+      'A fictional Winnipeg outdoor-gear storefront with product search and filters, a session cart, ' +
+      'provincial tax calculations and Stripe Checkout, plus staff tools for products and orders.',
+    image: makeBanner('Prairie Peak', '#ea580c', '#92400e'),
+    link: `${githubUrl}/Prairie-Peak-Outfitters-Online-Store`,
+    techList: ['Ruby', 'Ruby on Rails', 'PostgreSQL', 'Stripe Checkout', 'Active Storage'],
+  },
+  {
+    title: 'Simple Store: Product Catalogue',
+    description:
+      'A Rails catalogue seeded with 300 products across 10 categories, with product listing and ' +
+      'detail pages for prices, stock, descriptions and category information.',
+    image: makeBanner('Simple Store', '#2563eb', '#0e7490'),
+    link: `${githubUrl}/simple_store`,
+    techList: ['Ruby', 'Ruby on Rails', 'SQLite', 'Active Record'],
+  },
+  {
+    title: 'Simple CRM: Customer Directory',
+    description:
+      'A Rails customer directory with create, view, edit and delete workflows, customer photos, ' +
+      'alphabetized and missing-email views, and an Active Admin management area.',
+    image: makeBanner('Simple CRM', '#4f46e5', '#7e22ce'),
+    link: `${githubUrl}/simple-crm`,
+    techList: ['Ruby', 'Ruby on Rails', 'Active Admin', 'Active Storage'],
+  },
+  {
+    title: 'MovieHub: Movie Review CMS',
+    description:
+      'A PHP and MySQL movie catalogue with category browsing, keyword search and pagination, ' +
+      'movie details and comments; its admin area manages movies, categories, users and moderation.',
+    image: makeBanner('MovieHub', '#b91c1c', '#1e293b'),
+    link: `${githubUrl}/moviehub_milestone2`,
+    techList: ['PHP', 'MySQL', 'PDO', 'Bootstrap'],
+  },
+  {
+    title: 'A Dollar a Day: Charity Website',
+    description:
+      'A front-end charity website for food, clothing, housing and education initiatives, with a ' +
+      'carousel, volunteer and contact forms, and client-side donation form validation.',
+    image: makeBanner('A Dollar a Day', '#059669', '#1d4ed8'),
+    link: `${githubUrl}/adollaraday.com`,
+    techList: ['HTML', 'CSS', 'JavaScript'],
+  },
 ];
 
 /* ---------- Skills ---------- */
 export const skillsDescription =
-  'I focus on the JavaScript and TypeScript ecosystem. I like to work test-first, keep code ' +
-  'formatted and linted automatically, and package every project so it runs the same way on any computer.';
+  'My coursework covers frontend and full-stack development with React and TypeScript, Ruby on Rails, ' +
+  'and PHP. I like to keep code tested and formatted, and to package applications so they run consistently.';
 
 export interface Skill {
   name: string;
@@ -90,6 +143,10 @@ export const languagesAndFrameworks: Skill[] = [
   { name: 'React', level: 'Comfortable', usedFor: 'Component-based user interfaces' },
   { name: 'styled-components', level: 'Comfortable', usedFor: 'Component-level styling' },
   { name: 'React Router', level: 'Learning', usedFor: 'Multi-page navigation' },
+  { name: 'Ruby', level: 'Learning', usedFor: 'Rails applications and data models' },
+  { name: 'Ruby on Rails', level: 'Learning', usedFor: 'Trail, store and customer-directory apps' },
+  { name: 'PHP', level: 'Learning', usedFor: 'Movie catalogue and CMS features' },
+  { name: 'SQL', level: 'Learning', usedFor: 'Relational data in MySQL and SQLite projects' },
 ];
 
 export interface Tool {

@@ -18,7 +18,7 @@ const WorkPage: React.FC = () => {
 
   return (
     <PageStack>
-      <Section id="work" title="Work" subtitle="Projects from my program coursework">
+      <Section id="work" title="Work" subtitle="Coursework projects from across my program">
         <Row>
           <Label htmlFor="tech-filter" text="Filter by technology" />
           <Dropdown
