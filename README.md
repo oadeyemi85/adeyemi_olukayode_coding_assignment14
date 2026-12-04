@@ -19,9 +19,11 @@ Commands are written for **PowerShell** (Windows) and also work in macOS/Linux t
 
 ## 1. Quick start with Docker (localhost:5575)
 
-Requires Docker Desktop to be **installed and running**. Run these from the project root (the folder that contains the `Dockerfile`):
+Requires **Git** and Docker Desktop to be **installed and running**, plus an internet connection to clone the repository and download the build dependencies. Clone the complete repository first: the Dockerfile and README alone are not enough to build the site.
 
 ```powershell
+git clone https://github.com/oadeyemi85/adeyemi_olukayode_coding_assignment14.git
+cd adeyemi_olukayode_coding_assignment14
 docker build -t adeyemi_olukayode_final_site .
 docker run -d --name adeyemi_olukayode_coding_assignment14 -p 5575:5575 adeyemi_olukayode_final_site
 ```
@@ -57,11 +59,9 @@ The final image contains only static files and nginx (no Node, no source, no `no
 
 ## 2. Run locally without Docker
 
-Prerequisites: **Node.js 20.19+ (LTS)**, npm 9+, Git.
+Prerequisites: **Node.js 20.19+ (LTS)**, npm 9+, Git. After cloning and entering the repository as shown above:
 
 ```powershell
-git clone <your-github-repo-url>
-cd <repo-folder>
 npm install
 npm start            # development server at http://localhost:3000
 npm run storybook    # Storybook at http://localhost:6006
